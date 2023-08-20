@@ -1,0 +1,2 @@
+[Welcome to the watanabe-barber-shop wiki!
+](https://vercel.com/new/success?developer-id=&external-id=&redirect-url=&branch=main&deploymentUrl=watanabe-barber-shop-8i8hbyyos-watanabe0055.vercel.app&projectName=watanabe-barber-shop&s=https%3A%2F%2Fgithub.com%2Fwatanabe0055%2Fwatanabe-barber-shop&gitOrgLimit=&hasTrialAvailable=1&totalProjects=1)
